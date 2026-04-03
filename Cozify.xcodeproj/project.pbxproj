@@ -1,0 +1,492 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA000001 /* CozifyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000011 /* CozifyApp.swift */; };
+		AA000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000012 /* ContentView.swift */; };
+		AA000003 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA000013 /* Assets.xcassets */; };
+		AA000004 /* CaptureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000014 /* CaptureView.swift */; };
+		AA000005 /* ResultsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000015 /* ResultsView.swift */; };
+		AA000006 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000016 /* Theme.swift */; };
+		AA000007 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000017 /* Models.swift */; };
+		AA000008 /* AIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000018 /* AIService.swift */; };
+		AA000009 /* ImagePicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000019 /* ImagePicker.swift */; };
+		AA00000A /* CozyButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00001A /* CozyButton.swift */; };
+		AA00000B /* ItemCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00001B /* ItemCard.swift */; };
+		AA00000C /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00001C /* HomeView.swift */; };
+		AA00000D /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00001D /* HistoryView.swift */; };
+		AA00000E /* TransformingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00001E /* TransformingView.swift */; };
+		AA00000F /* BeforeAfterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00001F /* BeforeAfterView.swift */; };
+		AA000100 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000101 /* SettingsView.swift */; };
+		AA000200 /* TransformationRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000201 /* TransformationRecord.swift */; };
+		AA000202 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000203 /* OnboardingView.swift */; };
+		AA000204 /* NetworkMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000205 /* NetworkMonitor.swift */; };
+		AA000206 /* StylePickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000207 /* StylePickerView.swift */; };
+		AA000208 /* WishlistView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000209 /* WishlistView.swift */; };
+		AA00020A /* WishlistItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00020B /* WishlistItem.swift */; };
+		AA00020C /* AmazonService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00020D /* AmazonService.swift */; };
+		AA00020E /* AuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00020F /* AuthService.swift */; };
+		AA000210 /* GalleryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000211 /* GalleryView.swift */; };
+		AA000212 /* ShareCardGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000213 /* ShareCardGenerator.swift */; };
+		AA000214 /* ARPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000215 /* ARPreviewView.swift */; };
+		AA000216 /* ProjectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000217 /* ProjectView.swift */; };
+		AA000218 /* CozifyProject.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000219 /* CozifyProject.swift */; };
+		AA00021A /* VideoGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00021B /* VideoGenerator.swift */; };
+		AA00021C /* SubscriptionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00021D /* SubscriptionService.swift */; };
+		AA00021E /* AnalyticsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00021F /* AnalyticsService.swift */; };
+		AA000220 /* TabContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000221 /* TabContainerView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AA000010 /* Cozify.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Cozify.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA000011 /* CozifyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CozifyApp.swift; sourceTree = "<group>"; };
+		AA000012 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AA000013 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AA000014 /* CaptureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureView.swift; sourceTree = "<group>"; };
+		AA000015 /* ResultsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultsView.swift; sourceTree = "<group>"; };
+		AA000016 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		AA000017 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		AA000018 /* AIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIService.swift; sourceTree = "<group>"; };
+		AA000019 /* ImagePicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagePicker.swift; sourceTree = "<group>"; };
+		AA00001A /* CozyButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CozyButton.swift; sourceTree = "<group>"; };
+		AA00001B /* ItemCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemCard.swift; sourceTree = "<group>"; };
+		AA00001C /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		AA00001D /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		AA00001E /* TransformingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransformingView.swift; sourceTree = "<group>"; };
+		AA00001F /* BeforeAfterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BeforeAfterView.swift; sourceTree = "<group>"; };
+		AA000020 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AA000101 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		AA000201 /* TransformationRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransformationRecord.swift; sourceTree = "<group>"; };
+		AA000203 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		AA000205 /* NetworkMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkMonitor.swift; sourceTree = "<group>"; };
+		AA000207 /* StylePickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StylePickerView.swift; sourceTree = "<group>"; };
+		AA000209 /* WishlistView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishlistView.swift; sourceTree = "<group>"; };
+		AA00020B /* WishlistItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishlistItem.swift; sourceTree = "<group>"; };
+		AA00020D /* AmazonService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AmazonService.swift; sourceTree = "<group>"; };
+		AA00020F /* AuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthService.swift; sourceTree = "<group>"; };
+		AA000211 /* GalleryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GalleryView.swift; sourceTree = "<group>"; };
+		AA000213 /* ShareCardGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareCardGenerator.swift; sourceTree = "<group>"; };
+		AA000215 /* ARPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARPreviewView.swift; sourceTree = "<group>"; };
+		AA000217 /* ProjectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectView.swift; sourceTree = "<group>"; };
+		AA000219 /* CozifyProject.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CozifyProject.swift; sourceTree = "<group>"; };
+		AA00021B /* VideoGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoGenerator.swift; sourceTree = "<group>"; };
+		AA00021D /* SubscriptionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionService.swift; sourceTree = "<group>"; };
+		AA00021F /* AnalyticsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyticsService.swift; sourceTree = "<group>"; };
+		AA000221 /* TabContainerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabContainerView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AA000030 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA000040 = {
+			isa = PBXGroup;
+			children = (
+				AA000041 /* Cozify */,
+				AA000042 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AA000041 /* Cozify */ = {
+			isa = PBXGroup;
+			children = (
+				AA000011 /* CozifyApp.swift */,
+				AA000012 /* ContentView.swift */,
+				AA000043 /* Views */,
+				AA000044 /* Components */,
+				AA000045 /* Models */,
+				AA000046 /* Services */,
+				AA000013 /* Assets.xcassets */,
+				AA000020 /* Info.plist */,
+			);
+			path = Cozify;
+			sourceTree = "<group>";
+		};
+		AA000042 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA000010 /* Cozify.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AA000043 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				AA00001C /* HomeView.swift */,
+				AA000014 /* CaptureView.swift */,
+				AA00001E /* TransformingView.swift */,
+				AA000015 /* ResultsView.swift */,
+				AA00001D /* HistoryView.swift */,
+				AA000101 /* SettingsView.swift */,
+				AA000203 /* OnboardingView.swift */,
+				AA000207 /* StylePickerView.swift */,
+				AA000209 /* WishlistView.swift */,
+				AA000211 /* GalleryView.swift */,
+				AA000215 /* ARPreviewView.swift */,
+				AA000217 /* ProjectView.swift */,
+				AA000221 /* TabContainerView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		AA000044 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				AA000016 /* Theme.swift */,
+				AA000019 /* ImagePicker.swift */,
+				AA00001A /* CozyButton.swift */,
+				AA00001B /* ItemCard.swift */,
+				AA00001F /* BeforeAfterView.swift */,
+				AA000213 /* ShareCardGenerator.swift */,
+				AA00021B /* VideoGenerator.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		AA000045 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				AA000017 /* Models.swift */,
+				AA000201 /* TransformationRecord.swift */,
+				AA00020B /* WishlistItem.swift */,
+				AA000219 /* CozifyProject.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		AA000046 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				AA000018 /* AIService.swift */,
+				AA000205 /* NetworkMonitor.swift */,
+				AA00020D /* AmazonService.swift */,
+				AA00020F /* AuthService.swift */,
+				AA00021D /* SubscriptionService.swift */,
+				AA00021F /* AnalyticsService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AA000050 /* Cozify */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA000060 /* Build configuration list for PBXNativeTarget "Cozify" */;
+			buildPhases = (
+				AA000051 /* Sources */,
+				AA000030 /* Frameworks */,
+				AA000052 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Cozify;
+			productName = Cozify;
+			productReference = AA000010 /* Cozify.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA000070 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					AA000050 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = AA000071 /* Build configuration list for PBXProject "Cozify" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AA000040;
+			productRefGroup = AA000042 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA000050 /* Cozify */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AA000052 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA000003 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AA000051 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA000001 /* CozifyApp.swift in Sources */,
+				AA000002 /* ContentView.swift in Sources */,
+				AA000004 /* CaptureView.swift in Sources */,
+				AA000005 /* ResultsView.swift in Sources */,
+				AA000006 /* Theme.swift in Sources */,
+				AA000007 /* Models.swift in Sources */,
+				AA000008 /* AIService.swift in Sources */,
+				AA000009 /* ImagePicker.swift in Sources */,
+				AA00000A /* CozyButton.swift in Sources */,
+				AA00000B /* ItemCard.swift in Sources */,
+				AA00000C /* HomeView.swift in Sources */,
+				AA00000D /* HistoryView.swift in Sources */,
+				AA00000E /* TransformingView.swift in Sources */,
+				AA00000F /* BeforeAfterView.swift in Sources */,
+				AA000100 /* SettingsView.swift in Sources */,
+				AA000200 /* TransformationRecord.swift in Sources */,
+				AA000202 /* OnboardingView.swift in Sources */,
+				AA000204 /* NetworkMonitor.swift in Sources */,
+				AA000206 /* StylePickerView.swift in Sources */,
+				AA000208 /* WishlistView.swift in Sources */,
+				AA00020A /* WishlistItem.swift in Sources */,
+				AA00020C /* AmazonService.swift in Sources */,
+				AA00020E /* AuthService.swift in Sources */,
+				AA000210 /* GalleryView.swift in Sources */,
+				AA000212 /* ShareCardGenerator.swift in Sources */,
+				AA000214 /* ARPreviewView.swift in Sources */,
+				AA000216 /* ProjectView.swift in Sources */,
+				AA000218 /* CozifyProject.swift in Sources */,
+				AA00021A /* VideoGenerator.swift in Sources */,
+				AA00021C /* SubscriptionService.swift in Sources */,
+				AA00021E /* AnalyticsService.swift in Sources */,
+				AA000220 /* TabContainerView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AA000080 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AA000081 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AA000082 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Cozify/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Cozify;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Cozify needs camera access to photograph your space for cozy transformation";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Cozify needs photo library access to select photos of your space";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cozify.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AA000083 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Cozify/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Cozify;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Cozify needs camera access to photograph your space for cozy transformation";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Cozify needs photo library access to select photos of your space";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cozify.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AA000071 /* Build configuration list for PBXProject "Cozify" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA000080 /* Debug */,
+				AA000081 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA000060 /* Build configuration list for PBXNativeTarget "Cozify" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA000082 /* Debug */,
+				AA000083 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = AA000070 /* Project object */;
+}
